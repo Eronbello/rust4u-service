@@ -1,13 +1,13 @@
 # rust4u
 
 ## Description
-`rust4u` is an open-source portal where Rust developers can showcase and centralize their projects, seek community collaboration, and even post paid bounties for issues. Built entirely in Rust, it uses the Axum framework for the backend, SQLx for database operations, and blockchain integration for escrow-based bounties.
+`rust4u` is an open-source portal where Rust developers can showcase and centralize their projects, seek community collaboration, and even post paid bounties for issues. Built entirely in Rust, it uses the Axum framework for the backend, SQLx for database operations and PostgreSQL. Blockchain escrow for bounties is planned, not built yet.
 
 ## Features
 - **User Authentication** (JWT-based login & signup)
 - **Project Listings** (publish, edit, delete projects)
 - **Issue Bounty System** (fund issues and claim rewards)
-- **Blockchain Escrow Integration** (secure fund transfers for bounties)
+- **Blockchain Escrow Integration** (planned, not built yet)
 - **Database Migrations using SQLx**
 - **Fully Containerized with Docker**
 
@@ -164,5 +164,5 @@ This project is licensed under the **MIT License**.
 
 ## Tags
 ```
-#rust #axum #sqlx #postgresql #blockchain #web3 #open-source #docker #backend
+#rust #axum #sqlx #postgresql #open-source #docker #backend
 ```
